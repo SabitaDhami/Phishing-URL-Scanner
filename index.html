@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Phishing Link Scanner</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 500px; margin: 50px auto; text-align: center; }
+    input { width: 80%; padding: 10px; font-size: 16px; }
+    button { padding: 10px 20px; font-size: 16px; cursor: pointer; margin-top: 10px; }
+    #result { margin-top: 20px; font-weight: bold; font-size: 18px; }
+  </style>
+</head>
+<body>
+  <h2>Phishing URL Scanner</h2>
+  <input type="text" id="urlInput" placeholder="Paste a suspicious link here...">
+  <br>
+  <button onclick="scanURL()">Scan Link</button>
+  <div id="result"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
